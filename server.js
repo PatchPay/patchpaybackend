@@ -27,6 +27,7 @@ const adminTransactionsRoutes = require("./routes/admintransRoutes");
 const adminRfqsRoutes = require("./routes/adminrfqRoutes");
 const adminEscrowRoutes = require("./routes/adminescrowRoutes");
 const adminRateRoutes = require("./routes/adminRateRoutes");
+const adminOverviewRoutes = require('./routes/adminOverview')
 
 // Services
 const bankService = require("./services/bankService");
@@ -134,6 +135,7 @@ app.use("/api/admin/transactions", adminTransactionsRoutes);
 app.use("/api/admin/rfqs", adminRfqsRoutes);
 app.use("/api/admin/escrows", adminEscrowRoutes);
 app.use("/api/admin/rates", adminRateRoutes);
+app.use("/api/admin/overview",adminOverviewRoutes)
 /* ===========================
    ERROR HANDLING
 =========================== */
